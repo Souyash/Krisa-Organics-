@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kishalay Organics — Pure Natural Chemical-Free Food from Bengal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=2" />
+  </head>
+  <body>
+    <!-- 1. Top Header & Navigation Bar -->
+    <header class="site-header">
+      <div class="announcement-bar">
+        Farm-to-Kitchen Organic Goodness from Bengal &bull; Free Delivery on Orders
+      </div>
+
+      <div class="container header-inner">
+        <!-- Brand Logo -->
+        <a href="#top" class="brand-logo">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Kishalay Organics</span>
+            <span class="brand-sub">Kolkata &bull; West Bengal</span>
+          </span>
+        </a>
+
+        <!-- Search & Category Dropdown (Desktop) -->
+        <form id="desktop-search-form" class="search-bar desktop-only">
+          <div class="search-select-wrap">
+            <select id="desktop-category-select" aria-label="Select product category">
+              <option value="All Categories">All Categories</option>
+              <option value="Oil">Oil</option>
+              <option value="Staples">Staples</option>
+              <option value="Teas">Teas</option>
+              <option value="Ghee">Ghee</option>
+              <option value="Condiments & Edibles">Condiments &amp; Edibles</option>
+            </select>
+          </div>
+          <input
+            type="text"
+            id="desktop-search-input"
+            placeholder="Search Darjeeling tea, honey, rice, spices..."
+            aria-label="Search organic products"
+          />
+          <button type="button" id="desktop-clear-search" class="clear-btn hidden" aria-label="Clear search">
+            &times;
+          </button>
+          <button type="submit" class="search-submit-btn" aria-label="Search products">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </button>
+        </form>
+
+        <!-- Desktop Navigation -->
+        <nav class="main-nav desktop-nav" aria-label="Primary navigation">
+          <a href="#top">Home</a>
+          <a href="#our-belief">Our Story</a>
+          <a href="#deal-of-the-day">Shop</a>
+          <a href="#contact-footer">Contact Us</a>
+          <button type="button" class="nav-login-btn" id="open-login-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            Login
+          </button>
+        </nav>
+
+        <!-- Right Cart Button & Mobile Menu Toggle -->
+        <div class="header-actions">
+          <button type="button" id="open-cart-btn" class="cart-pill-btn" aria-label="Open shopping cart">
+            <span class="cart-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+              <span id="cart-count-badge" class="cart-badge hidden">0</span>
+            </span>
+            <span id="cart-total-label" class="cart-total">₹0.00</span>
+          </button>
+
+          <button type="button" id="mobile-menu-toggle" class="mobile-toggle-btn" aria-label="Toggle navigation menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Bar -->
+      <div class="container mobile-search-wrap">
+        <form id="mobile-search-form" class="search-bar mobile-search">
+          <select id="mobile-category-select" aria-label="Select category">
+            <option value="All Categories">All</option>
+            <option value="Oil">Oil</option>
+            <option value="Staples">Staples</option>
+            <option value="Teas">Teas</option>
+            <option value="Ghee">Ghee</option>
+            <option value="Condiments & Edibles">Condiments &amp; Edibles</option>
+          </select>
+          <input
+            type="text"
+            id="mobile-search-input"
+            placeholder="Search organic products..."
+            aria-label="Search products"
+          />
+          <button type="submit" class="search-submit-btn" aria-label="Search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <div id="mobile-nav-drawer" class="mobile-nav hidden">
+        <a href="#top" class="mobile-nav-link">Home</a>
+        <a href="#our-belief" class="mobile-nav-link">Our Story</a>
+        <a href="#deal-of-the-day" class="mobile-nav-link">Shop</a>
+        <a href="#contact-footer" class="mobile-nav-link">Contact Us</a>
+        <button type="button" id="mobile-login-btn" class="mobile-nav-link mobile-login">
+          Login / Account
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Hero Section -->
+      <section id="top" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-pill">Farm-to-Kitchen &bull; Kolkata, West Bengal</div>
+            <h1>Organic Foods at your Doorsteps</h1>
+            <p class="hero-subtitle">
+              Discover pure, chemical-free staples, single-origin Darjeeling &amp; Dooars teas,
+              cold-pressed oils, and hand-pounded Bengal rice—grown ethically by local farmers
+              and delivered fresh to your kitchen.
+            </p>
+            <div class="hero-ctas">
+              <a href="#deal-of-the-day" class="btn btn-primary">
+                Start Shopping
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#signup-banner" class="btn btn-outline">Join Now</a>
+            </div>
+          </div>
+
+          <div class="hero-visuals">
+            <div class="hero-img-tall">
+              <img
+                src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=80"
+                alt="Fresh organic Bengal tea leaves"
+                loading="lazy"
+                data-fallback="Organic Bengal Tea"
+              />
+            </div>
+            <div class="hero-visual-col">
+              <div class="hero-img-square">
+                <img
+                  src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=80"
+                  alt="Raw forest honey and natural sweeteners"
+                  loading="lazy"
+                  data-fallback="Raw Organic Honey"
+                />
+              </div>
+              <div class="hero-badge-card">
+                <strong>100% Chemical-Free</strong>
+                <span>Directly supporting smallholder farmers across West Bengal.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats Bar & 3 Feature Highlights -->
+      <section class="container stats-features-section">
+        <div id="stats-bar" class="stats-bar"></div>
+        <div id="features-grid" class="features-grid"></div>
+      </section>
+
+      <!-- 3. Shop by Collections Carousel -->
+      <section class="container section-block">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Ranges</span>
+            <h2>Shop by Collections</h2>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="icon-circle-btn" data-scroll-target="collections-track" data-dir="left" aria-label="Scroll collections left">
+              &#8249;
+            </button>
+            <button type="button" class="icon-circle-btn" data-scroll-target="collections-track" data-dir="right" aria-label="Scroll collections right">
+              &#8250;
+            </button>
+          </div>
+        </div>
+        <div id="collections-track" class="carousel-track"></div>
+      </section>
+
+      <!-- 4. Shop by Category Carousel -->
+      <section class="container section-block">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Pure Pantry Aisles</span>
+            <h2>Shop by Category</h2>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="icon-circle-btn" data-scroll-target="categories-track" data-dir="left" aria-label="Scroll categories left">
+              &#8249;
+            </button>
+            <button type="button" class="icon-circle-btn" data-scroll-target="categories-track" data-dir="right" aria-label="Scroll categories right">
+              &#8250;
+            </button>
+          </div>
+        </div>
+        <div id="categories-track" class="carousel-track"></div>
+      </section>
+
+      <!-- 5. Best Sellers Showcase -->
+      <section class="container section-block">
+        <div class="story-banner">
+          <div class="story-copy">
+            <span class="story-eyebrow">Best Sellers Showcase</span>
+            <h2>Browse our Best Sellers</h2>
+            <p>
+              From aromatic single-estate Dooars &amp; Darjeeling teas to raw forest honey
+              and hand-pounded Dhenki Chanta rice, see how our farm-to-kitchen model
+              preserves purity at every step.
+            </p>
+            <ul class="story-list">
+              <li>Small-batch harvests tested for zero chemical residue</li>
+              <li>Fair farm-gate pricing for Bengal growers</li>
+            </ul>
+            <a href="#deal-of-the-day" class="btn btn-amber">Shop Best Sellers &rarr;</a>
+          </div>
+
+          <div class="story-media" id="story-media-box">
+            <div id="story-poster" class="story-poster">
+              <img
+                src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=1200&q=80"
+                alt="Kishalay Organics Farm to Kitchen Harvest"
+                loading="lazy"
+                data-fallback="Kishalay Organics Harvest"
+              />
+              <div class="story-poster-overlay">
+                <button type="button" id="play-story-btn" class="play-btn" aria-label="Play Kishalay Organics harvest story">
+                  &#9654;
+                </button>
+                <span>Watch Farm-to-Kitchen Story</span>
+              </div>
+            </div>
+
+            <div id="story-reel" class="story-reel hidden">
+              <div class="story-reel-top">
+                <span>Kishalay Organics &bull; Bengal Harvest Reel</span>
+                <button type="button" id="close-story-btn" class="text-link-btn">Close Preview</button>
+              </div>
+              <div class="story-reel-steps">
+                <div class="reel-card">
+                  <strong>01 &bull; Harvest</strong>
+                  <p>Partner farmers in Dooars, Darjeeling &amp; South 24 Parganas cultivate without synthetic inputs.</p>
+                </div>
+                <div class="reel-card">
+                  <strong>02 &bull; Traditional Craft</strong>
+                  <p>Hand-pounded Dhenki Chanta rice, cold-pressed oils, and slow-ground spices lock in nutrients.</p>
+                </div>
+                <div class="reel-card">
+                  <strong>03 &bull; Your Table</strong>
+                  <p>Hygienically packed and delivered straight to homes across Kolkata &amp; India.</p>
+                </div>
+              </div>
+              <small>100% traceable organic batches &bull; Kishalay Organics Kolkata</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Deal of the Day Products Grid -->
+      <section id="deal-of-the-day" class="container section-block">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Daily Fresh Picks</span>
+            <h2>Deal of the Day</h2>
+          </div>
+          <button type="button" id="reset-filter-btn-deal" class="filter-reset-pill hidden"></button>
+        </div>
+        <div id="deal-products-grid" class="products-grid"></div>
+      </section>
+
+      <!-- 7. First-Purchase Discount Banner -->
+      <section id="signup-banner" class="container section-block">
+        <div class="signup-banner">
+          <div class="signup-copy">
+            <span class="signup-pill">Welcome Offer</span>
+            <h2>Get 25% Discount on your first purchase</h2>
+            <p>Just Sign Up &amp; Register it now to become member.</p>
+          </div>
+          <div class="signup-form-wrap">
+            <form id="signup-form" class="signup-form">
+              <input type="text" id="signup-name" required placeholder="Your Name" aria-label="Name" />
+              <input type="email" id="signup-email" required placeholder="Email Address" aria-label="Email" />
+              <button type="submit" class="btn btn-dark">Submit</button>
+            </form>
+            <div id="signup-confirmation" class="signup-confirmation hidden">
+              <strong id="signup-confirm-title">Welcome to Kishalay Organics!</strong>
+              <p id="signup-confirm-text"></p>
+              <button type="button" id="signup-reset-btn" class="text-link-btn">Register another member</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Just Arrived Products Grid -->
+      <section id="just-arrived" class="container section-block">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">New Harvests</span>
+            <h2>Just Arrived</h2>
+          </div>
+          <button type="button" id="reset-filter-btn-new" class="filter-reset-pill hidden"></button>
+        </div>
+        <div id="just-arrived-grid" class="products-grid"></div>
+      </section>
+
+      <!-- 9. Our Belief Section -->
+      <section id="our-belief" class="belief-section">
+        <div class="container">
+          <div class="section-center-head">
+            <span class="eyebrow">Our Purpose &amp; Values</span>
+            <h2>Our Belief</h2>
+            <p>
+              Every harvest connects conscious households with Bengal&apos;s farming
+              communities and children&apos;s education.
+            </p>
+          </div>
+          <div id="beliefs-grid" class="beliefs-grid"></div>
+        </div>
+      </section>
+
+      <!-- 10. Bulk / Wholesale Banner -->
+      <section class="container section-block">
+        <div class="wholesale-banner">
+          <div class="wholesale-copy">
+            <div class="wholesale-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16.5 9.4 7.55 4.24" />
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                <polyline points="3.29 7 12 12 20.71 7" />
+                <line x1="12" x2="12" y1="22" y2="12" />
+              </svg>
+            </div>
+            <div>
+              <h2>Looking to buy in bulk?</h2>
+              <p>Our wholesale team is available and will assist you during the process.</p>
+            </div>
+          </div>
+          <button type="button" id="open-wholesale-btn" class="btn btn-primary">
+            Get in touch &rarr;
+          </button>
+        </div>
+      </section>
+
+      <!-- 11. Partners & Search Tags -->
+      <section class="container section-block partners-tags-section">
+        <div class="partners-strip">
+          <span class="partners-label">Our Technology &amp; Ecosystem Partner</span>
+          <div class="partner-badge">
+            <span class="partner-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2" />
+                <path d="M8.5 2h7" />
+                <path d="M7 16h10" />
+              </svg>
+            </span>
+            <strong>Curiocity Labs</strong>
+          </div>
+        </div>
+
+        <div class="search-tags-block">
+          <h3>People are also looking for</h3>
+          <div id="search-tags-list" class="search-tags-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 12. Footer Trust Strip & 13. Footer -->
+    <footer id="contact-footer">
+      <div class="trust-strip">
+        <div id="trust-strip-grid" class="container trust-strip-grid"></div>
+      </div>
+
+      <div class="main-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand-col">
+            <div class="footer-logo">
+              <span class="footer-logo-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </span>
+              <strong>Kishalay Organics</strong>
+            </div>
+            <p class="footer-tagline">
+              Pure Natural Chemical-Free Food for Wellness : Farm to Kitchen Model
+            </p>
+            <div class="footer-outlets">
+              <h4>Retail Outlets</h4>
+              <p>Organic Haat, Rajarhat, AA II, Deshbandhu Nagar, Kolkata, New Town, West Bengal 700156</p>
+              <p>4, Bhowmick Park, Kamrabad, Sonarpur, Kolkata - 700150, West Bengal</p>
+            </div>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Policies</h4>
+            <ul>
+              <li><button type="button" class="policy-btn" data-policy="Privacy Policy">Privacy Policy</button></li>
+              <li><button type="button" class="policy-btn" data-policy="Refund Policy">Refund Policy</button></li>
+              <li><button type="button" class="policy-btn" data-policy="Shipping Policy">Shipping Policy</button></li>
+              <li><button type="button" class="policy-btn" data-policy="Terms of Service">Terms of Service</button></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#our-belief">Our Story</a></li>
+              <li><a href="#deal-of-the-day">Shop</a></li>
+              <li><button type="button" id="footer-cart-btn">Cart</button></li>
+              <li><button type="button" id="footer-billing-btn">Billing</button></li>
+              <li><button type="button" id="footer-orders-btn">Order History</button></li>
+              <li><a href="#contact-footer">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-col">
+            <h4>Contact Us</h4>
+            <p>
+              <strong>Corporate Office:</strong><br />
+              4, Bhowmick Park, Kamrabad, Sonarpur, Kolkata - 700150, West Bengal
+            </p>
+            <p>
+              <strong>Sales Enquiry:</strong>
+              <a href="mailto:sales@kishalayorganics.in">sales@kishalayorganics.in</a>
+            </p>
+            <p>
+              <strong>Supplier / Vendor Enquiry:</strong>
+              <a href="mailto:info@kishalayorganics.in">info@kishalayorganics.in</a>
+            </p>
+            <p>
+              <strong>Phone:</strong><br />
+              62906 03947 | 91639 78864 | 86973 14798
+            </p>
+          </div>
+        </div>
+
+        <div class="container footer-bottom">
+          <span>&copy; Kishalay Organics. All rights reserved.</span>
+          <span>Kolkata, West Bengal &bull; Farm-to-Kitchen Organic Food</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Slide-Over Cart Drawer -->
+    <div id="cart-drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true">
+      <aside class="cart-drawer" role="dialog" aria-label="Shopping cart">
+        <div class="cart-drawer-head">
+          <div class="cart-drawer-title">
+            <h2>Your Basket</h2>
+            <span id="drawer-item-count" class="drawer-count-pill">0 items</span>
+          </div>
+          <button type="button" id="close-cart-btn" class="close-modal-btn" aria-label="Close cart">&times;</button>
+        </div>
+
+        <div id="cart-drawer-body" class="cart-drawer-body"></div>
+
+        <div id="cart-drawer-footer" class="cart-drawer-footer hidden">
+          <div class="cart-summary-row">
+            <span>Subtotal</span>
+            <span id="drawer-subtotal">₹0.00</span>
+          </div>
+          <div class="cart-summary-row">
+            <span>Delivery</span>
+            <span class="free-text">Free</span>
+          </div>
+          <div class="cart-summary-total">
+            <span>Total</span>
+            <span id="drawer-total">₹0.00</span>
+          </div>
+          <button type="button" id="checkout-btn" class="btn btn-primary btn-full">
+            Proceed to Checkout
+          </button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Wholesale Inquiry Modal -->
+    <div id="wholesale-modal" class="modal-backdrop hidden">
+      <div class="modal-card">
+        <button type="button" class="close-modal-btn" data-close-modal="wholesale-modal" aria-label="Close">&times;</button>
+        <form id="wholesale-form" class="modal-form">
+          <h3>Bulk &amp; Wholesale Inquiry</h3>
+          <p>Share your requirements and our wholesale team will assist you with bulk pricing and delivery.</p>
+          <input type="text" required placeholder="Business / Contact Name" />
+          <input type="text" required placeholder="Email or Phone Number" />
+          <textarea rows="3" required placeholder="Products &amp; approximate quantity (e.g. Dooars CTC Tea 50kg, Dudheswar Rice 100kg)"></textarea>
+          <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+        </form>
+        <div id="wholesale-success" class="modal-success hidden">
+          <h3>Wholesale Inquiry Sent</h3>
+          <p>Our Kolkata wholesale team will reach out shortly, or email <strong>sales@kishalayorganics.in</strong>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal-backdrop hidden">
+      <div class="modal-card modal-sm">
+        <button type="button" class="close-modal-btn" data-close-modal="login-modal" aria-label="Close">&times;</button>
+        <form id="login-form" class="modal-form">
+          <h3>Member Login</h3>
+          <p>Sign in to view your order history or saved addresses. Guest shopping is always open.</p>
+          <input type="email" required placeholder="Email Address" />
+          <input type="password" required placeholder="Password" />
+          <button type="submit" class="btn btn-primary btn-full">Login</button>
+        </form>
+        <div id="login-success" class="modal-success hidden">
+          <h3>Sign-in Link Sent</h3>
+          <p>Check your inbox for a one-tap login link. You can continue adding items to your basket right away.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Policy Modal -->
+    <div id="policy-modal" class="modal-backdrop hidden">
+      <div class="modal-card">
+        <button type="button" class="close-modal-btn" data-close-modal="policy-modal" aria-label="Close">&times;</button>
+        <h3 id="policy-modal-title">Policy</h3>
+        <p id="policy-modal-body" class="policy-text"></p>
+      </div>
+    </div>
+
+    <script src="js/data.js?v=2"></script>
+    <script src="js/app.js?v=2"></script>
+  </body>
+</html>
