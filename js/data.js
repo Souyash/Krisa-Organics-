@@ -225,6 +225,338 @@ window.KISHALAY_DATA = {
     },
   ],
 
+  catalogProducts: [
+    // Oil (4 items)
+    {
+      id: 'cat-oil-mustard',
+      name: 'Kachi Ghani Mustard Oil',
+      category: 'Oil',
+      origin: 'Birbhum, West Bengal',
+      description: 'Traditional cold-pressed black mustard oil with pungent aroma and natural antioxidants.',
+      image:
+        'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 110 },
+        { label: '500ml', price: 210 },
+        { label: '1L', price: 395 },
+      ],
+    },
+    {
+      id: 'cat-oil-groundnut',
+      name: 'Wood-Pressed Groundnut Oil',
+      category: 'Oil',
+      origin: 'Bankura, West Bengal',
+      description: 'Unrefined, ghani-extracted organic peanut oil ideal for everyday Indian cooking.',
+      image:
+        'https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 120 },
+        { label: '500ml', price: 230 },
+        { label: '1L', price: 440 },
+      ],
+    },
+    {
+      id: 'cat-oil-coconut',
+      name: 'Virgin Coconut Oil',
+      category: 'Oil',
+      origin: 'Coastal Bengal',
+      description: 'Cold-processed from fresh organic coconut milk, retaining natural lauric acid.',
+      image:
+        'https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 165 },
+        { label: '500ml', price: 315 },
+        { label: '1L', price: 590 },
+      ],
+    },
+    {
+      id: 'cat-oil-sesame',
+      name: 'Cold-Pressed Sesame (Til) Oil',
+      category: 'Oil',
+      origin: 'Purulia, West Bengal',
+      description: 'Nutty, nutrient-dense organic white sesame oil extracted at low temperatures.',
+      image:
+        'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 145 },
+        { label: '500ml', price: 275 },
+        { label: '1L', price: 520 },
+      ],
+    },
+
+    // Staples (4 items)
+    {
+      id: 'cat-staples-dudheswar',
+      name: 'Dudheswar Rice (Dhenki Chanta)',
+      category: 'Staples',
+      origin: 'South 24 Parganas, Bengal',
+      description: 'Traditional hand-pounded (Dhenki Chanta) aromatic heirloom Bengal rice.',
+      image:
+        'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 150 },
+        { label: '500g', price: 290 },
+        { label: '1kg', price: 560 },
+      ],
+    },
+    {
+      id: 'cat-staples-gobindobhog',
+      name: 'Gobindobhog Aromatic Rice',
+      category: 'Staples',
+      origin: 'Bardhaman, West Bengal',
+      description: 'Short-grain, sweet-scented heritage Bengal rice prized for pulao and payesh.',
+      image:
+        'https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 65 },
+        { label: '500g', price: 120 },
+        { label: '1kg', price: 225 },
+      ],
+    },
+    {
+      id: 'cat-staples-tulaipanji',
+      name: 'Tulaipanji Heirloom Rice',
+      category: 'Staples',
+      origin: 'Uttar Dinajpur, Bengal',
+      description: 'GI-tagged fragrant organic rice cultivated naturally in northern Bengal.',
+      image:
+        'https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 70 },
+        { label: '500g', price: 135 },
+        { label: '1kg', price: 255 },
+      ],
+    },
+    {
+      id: 'cat-staples-masoor',
+      name: 'Organic Masoor Dal (Red Lentils)',
+      category: 'Staples',
+      origin: 'Murshidabad, West Bengal',
+      description: 'Unpolished, protein-rich split red lentils grown without synthetic pesticides.',
+      image:
+        'https://images.unsplash.com/photo-1585996809859-0f6c1e8f9a1b?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 55 },
+        { label: '500g', price: 105 },
+        { label: '1kg', price: 195 },
+      ],
+    },
+
+    // Teas (4 items)
+    {
+      id: 'cat-teas-dooars',
+      name: 'Dooars CTC Tea',
+      category: 'Teas',
+      origin: 'Dooars, West Bengal',
+      description: 'Brisk, malty single-origin CTC leaf from lush Dooars gardens.',
+      image:
+        'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 90 },
+        { label: '500g', price: 175 },
+        { label: '1kg', price: 340 },
+      ],
+    },
+    {
+      id: 'cat-teas-darjeeling',
+      name: 'Darjeeling Tea',
+      category: 'Teas',
+      origin: 'Darjeeling Hills, West Bengal',
+      description: 'Delicate, floral first-flush whole leaf tea from high-altitude Himalayan slopes.',
+      image:
+        'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 150 },
+        { label: '500g', price: 290 },
+        { label: '1kg', price: 560 },
+      ],
+    },
+    {
+      id: 'cat-teas-green',
+      name: 'Darjeeling Organic Green Tea',
+      category: 'Teas',
+      origin: 'Kurseong, Darjeeling',
+      description: 'Light, grassy whole-leaf green tea gently steamed to preserve catechins.',
+      image:
+        'https://images.unsplash.com/photo-1627435601361-ec25f5b1d0e5?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 180 },
+        { label: '500g', price: 345 },
+        { label: '1kg', price: 660 },
+      ],
+    },
+    {
+      id: 'cat-teas-masala',
+      name: 'Organic Masala Chai Blend',
+      category: 'Teas',
+      origin: 'Dooars & Bengal Spices',
+      description: 'Assam-style Dooars tea blended with organic ginger, cardamom, cinnamon, and clove.',
+      image:
+        'https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 130 },
+        { label: '500g', price: 250 },
+        { label: '1kg', price: 480 },
+      ],
+    },
+
+    // Ghee (4 items)
+    {
+      id: 'cat-ghee-bilona',
+      name: 'A2 Bilona Desi Cow Ghee',
+      category: 'Ghee',
+      origin: 'Nadia, West Bengal',
+      description: 'Slow-churned from whole curd of grass-fed indigenous cows using wooden bilona.',
+      image:
+        'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 340 },
+        { label: '500ml', price: 650 },
+        { label: '1L', price: 1250 },
+      ],
+    },
+    {
+      id: 'cat-ghee-gir',
+      name: 'Gir Cow Cultured A2 Ghee',
+      category: 'Ghee',
+      origin: 'Partner Dairy Collective',
+      description: 'Rich golden granular ghee with high smoke point and authentic nutty aroma.',
+      image:
+        'https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 390 },
+        { label: '500ml', price: 750 },
+        { label: '1L', price: 1450 },
+      ],
+    },
+    {
+      id: 'cat-ghee-sahiwal',
+      name: 'Sahiwal Cow Hand-Churned Ghee',
+      category: 'Ghee',
+      origin: 'Hooghly, West Bengal',
+      description: 'Small-batch clarified butter crafted from free-grazing Sahiwal cow milk.',
+      image:
+        'https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 360 },
+        { label: '500ml', price: 695 },
+        { label: '1L', price: 1340 },
+      ],
+    },
+    {
+      id: 'cat-ghee-herbal',
+      name: 'Spiced Herbal A2 Cow Ghee',
+      category: 'Ghee',
+      origin: 'Rural Bengal',
+      description: 'Traditional A2 cow ghee gently infused with organic turmeric and black pepper.',
+      image:
+        'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250ml', price: 380 },
+        { label: '500ml', price: 730 },
+        { label: '1L', price: 1400 },
+      ],
+    },
+
+    // Condiments & Edibles (4 items)
+    {
+      id: 'cat-cond-honey',
+      name: 'Honey',
+      category: 'Condiments & Edibles',
+      origin: 'Sundarbans & Bengal Forests',
+      description: 'Unprocessed, raw multiflora honey harvested ethically without sugar adulteration.',
+      image:
+        'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 140 },
+        { label: '500g', price: 270 },
+        { label: '1kg', price: 520 },
+      ],
+    },
+    {
+      id: 'cat-cond-jaggery',
+      name: 'Jaggery Powder',
+      category: 'Condiments & Edibles',
+      origin: 'Rural Bengal',
+      description: 'Chemical-free, sun-dried organic sugarcane jaggery powder rich in natural minerals.',
+      image:
+        'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 75 },
+        { label: '500g', price: 145 },
+        { label: '1kg', price: 280 },
+      ],
+    },
+    {
+      id: 'cat-cond-jeera',
+      name: 'Jeera Powder',
+      category: 'Condiments & Edibles',
+      origin: 'Smallholder Spice Farms',
+      description: 'Slow-roasted and cold-ground organic cumin powder with intense earthy aroma.',
+      image:
+        'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 110 },
+        { label: '500g', price: 210 },
+        { label: '1kg', price: 400 },
+      ],
+    },
+    {
+      id: 'cat-cond-dhania',
+      name: 'Dhania Powder',
+      category: 'Condiments & Edibles',
+      origin: 'Organic Spice Collective',
+      description: 'Fragrant, freshly milled organic coriander seed powder with zero fillers.',
+      image:
+        'https://images.unsplash.com/photo-1599909533681-74fca81c18e1?auto=format&fit=crop&w=700&q=80',
+      discount: 0,
+      rating: null,
+      variants: [
+        { label: '250g', price: 35 },
+        { label: '500g', price: 65 },
+        { label: '1kg', price: 125 },
+      ],
+    },
+  ],
+
   beliefs: [
     {
       title: '100% Organic Food',

@@ -279,9 +279,25 @@
     attachImageFallbacks(container);
   }
 
+  function renderCatalogTabs() {
+    const tabs = ['All Categories', 'Oil', 'Staples', 'Teas', 'Ghee', 'Condiments & Edibles'];
+    const wrap = document.getElementById('catalog-filter-tabs');
+    if (!wrap) return;
+    wrap.innerHTML = tabs
+      .map(
+        (cat) => `
+        <button type="button" class="catalog-tab-btn ${state.selectedCategory === cat ? 'active' : ''}" data-catalog-tab="${escapeHtml(cat)}">
+          ${escapeHtml(cat === 'All Categories' ? 'All (20)' : cat)}
+        </button>`
+      )
+      .join('');
+  }
+
   function renderProducts() {
     renderProductGrid('deal-products-grid', filterList(DATA.dealProducts));
     renderProductGrid('just-arrived-grid', filterList(DATA.justArrivedProducts));
+    renderProductGrid('catalog-products-grid', filterList(DATA.catalogProducts));
+    renderCatalogTabs();
 
     const parts = [];
     if (state.selectedCategory !== 'All Categories') parts.push(state.selectedCategory);
@@ -369,7 +385,8 @@
   function findProductById(id) {
     return (
       DATA.dealProducts.find((p) => p.id === id) ||
-      DATA.justArrivedProducts.find((p) => p.id === id)
+      DATA.justArrivedProducts.find((p) => p.id === id) ||
+      DATA.catalogProducts.find((p) => p.id === id)
     );
   }
 
@@ -472,7 +489,15 @@
         syncFilterInputs();
         renderCategories();
         renderProducts();
-        document.getElementById('deal-of-the-day').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('all-products').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      const catalogTab = e.target.closest('[data-catalog-tab]');
+      if (catalogTab) {
+        state.selectedCategory = catalogTab.dataset.catalogTab;
+        syncFilterInputs();
+        renderCategories();
+        renderProducts();
       }
 
       const tagBtn = e.target.closest('[data-tag]');
